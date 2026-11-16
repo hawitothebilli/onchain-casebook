@@ -1,0 +1,452 @@
+{
+  "slug": "bn-hacker-2026-11-01",
+  "title": "被標記為 bn hacker 的錢包:換 BTC 再賣出",
+  "date": "2026-11-01",
+  "status": "追蹤中",
+  "asof": "2026-11-02 13:45",
+  "summary": "一半資金 485,277 SOL 移到新錢包未動;其餘拆批換 BTC,隔天起市場賣出,淨賣 16,089 SOL。",
+  "tags": [
+    "拆批轉出",
+    "跨鏈",
+    "換成 BTC",
+    "被擋 / 退款",
+    "市場賣出"
+  ],
+  "stats": [
+    {
+      "label": "移到新錢包、未動",
+      "value": "485,277 SOL",
+      "note": "11-01 17:39 轉出"
+    },
+    {
+      "label": "追到的 BTC",
+      "value": "15.27 BTC",
+      "note": "分散在多個新地址"
+    },
+    {
+      "label": "淨市場賣出",
+      "value": "16,089 SOL",
+      "note": "賣出 24,855 − 買回 8,766"
+    },
+    {
+      "label": "賣出換到",
+      "value": "$1,522,223",
+      "note": "依每筆實際換到的 USDC"
+    },
+    {
+      "label": "跨鏈被擋或退回",
+      "value": "至少 4 次",
+      "note": "Relay 3 次、Chainflip 1 次"
+    },
+    {
+      "label": "CoinJoin 混幣",
+      "value": "0 次",
+      "note": "截至 11-02 13:45"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "main",
+      "name": "主錢包",
+      "role": "source",
+      "col": 0,
+      "chain": "sol",
+      "addr": "AffzFDKZbyMiU11zmVBoAqD25ugpr7xoWWyRyGigBEaU",
+      "note": "剩 441,390 SOL"
+    },
+    {
+      "id": "eze",
+      "name": "存放錢包",
+      "role": "wallet",
+      "col": 1,
+      "chain": "sol",
+      "addr": "Eze86Ngj2Ue4xKBbTHgXbhm22xnVF4aTxKrhUuVNDrrD",
+      "note": "485,277 SOL 未動"
+    },
+    {
+      "id": "sd",
+      "name": "中轉錢包",
+      "role": "wallet",
+      "col": 1,
+      "chain": "sol",
+      "addr": "7SDuVQ2SkaHBURbxzyXAr8coNcLV2ZuSLkteoRYfQ2fK",
+      "note": "分批的出發點"
+    },
+    {
+      "id": "fw9p",
+      "name": "賣出錢包 A",
+      "role": "wallet",
+      "col": 1,
+      "chain": "sol",
+      "addr": "Fw9P2sFuSRg5VC3nGyh7tx9F76TYVDvQWpaazWpp6848",
+      "note": "11-02 賣出"
+    },
+    {
+      "id": "in86",
+      "name": "賣出錢包 B",
+      "role": "wallet",
+      "col": 1,
+      "chain": "sol",
+      "addr": "86incTwCCSzRdc1idREAR5eZNeEJ9a4iSyeik8oxtMQF",
+      "note": "11-02 賣出"
+    },
+    {
+      "id": "batch",
+      "name": "分批錢包",
+      "role": "group",
+      "col": 2,
+      "chain": "sol",
+      "note": "每批 500 SOL,數十個"
+    },
+    {
+      "id": "h7g",
+      "name": "跨鏈中繼",
+      "role": "service",
+      "col": 2,
+      "chain": "sol",
+      "addr": "6H7GCfCx8JMUACbmSYZjConeJGzViPHhMvvYak5SDDBe",
+      "note": "SOL 換 USDC 再跨鏈"
+    },
+    {
+      "id": "ark",
+      "name": "USDC 收款 A",
+      "role": "wallet",
+      "col": 2,
+      "chain": "sol",
+      "addr": "ARk92boxCbssS2p8AL3x9GvLzZYxcRFueXvpUnGGZciQ",
+      "note": "買回又賣出"
+    },
+    {
+      "id": "cjh",
+      "name": "USDC 收款 B",
+      "role": "wallet",
+      "col": 2,
+      "chain": "sol",
+      "addr": "CJHAbV1sNxNzgeT1uDK4tugJCcLrNBwWHVd3t3UrG2i",
+      "note": "收 573,381 USDC"
+    },
+    {
+      "id": "relay",
+      "name": "Relay",
+      "role": "service",
+      "col": 3,
+      "chain": "sol",
+      "addr": "7uTT8Xi5RWXzy7h9XL244GRgEycDYDhLjr3ZyNdXi8pZ",
+      "note": "SOL 跨鏈換 BTC"
+    },
+    {
+      "id": "x5b",
+      "name": "ETH 中繼",
+      "role": "service",
+      "col": 3,
+      "chain": "eth",
+      "addr": "0x5b5c62f6140fdc5fc19105dccd89dfb1b4d66429",
+      "note": "收到就同額轉出"
+    },
+    {
+      "id": "fan",
+      "name": "打散",
+      "role": "group",
+      "col": 3,
+      "chain": "sol",
+      "note": "USDC 拆給數十個地址"
+    },
+    {
+      "id": "rbtc",
+      "name": "BTC 群 A",
+      "role": "btc",
+      "col": 4,
+      "chain": "btc",
+      "many": true,
+      "note": "Relay 換,每批約 0.605"
+    },
+    {
+      "id": "cf",
+      "name": "Chainflip",
+      "role": "service",
+      "col": 4,
+      "chain": "eth",
+      "addr": "0xF5e10380213880111522dd0efD3dbb45b9f62Bcc",
+      "note": "USDC 換 BTC"
+    },
+    {
+      "id": "rej",
+      "name": "被擋 / 退回",
+      "role": "blocked",
+      "col": 5,
+      "chain": "sol",
+      "note": "封鎖、退款、拒絕"
+    },
+    {
+      "id": "b4ps5",
+      "name": "第一批 BTC",
+      "role": "btc",
+      "col": 5,
+      "chain": "btc",
+      "addr": "bc1q8xnarcqhjkg3v77dtzy4x9vrqst9e7z4n04ps5",
+      "note": "1.0196 BTC 未動"
+    },
+    {
+      "id": "mrpf",
+      "name": "BTC 合併 1",
+      "role": "btc",
+      "col": 5,
+      "chain": "btc",
+      "addr": "bc1q4kfm6t0dpsztckm4a73uggsgutfvdkacfzmrpf",
+      "note": "3.0391 BTC 未動"
+    },
+    {
+      "id": "eeuy",
+      "name": "BTC 合併 2",
+      "role": "btc",
+      "col": 5,
+      "chain": "btc",
+      "addr": "bc1qr90qulgpa5pmuy24njkz3fe0cqrfcmye4feeuy",
+      "note": "2.9659 BTC 未動"
+    }
+  ],
+  "edges": [
+    {
+      "from": "main",
+      "to": "eze",
+      "label": "485,277 SOL"
+    },
+    {
+      "from": "main",
+      "to": "sd",
+      "label": "多批 838~4,190"
+    },
+    {
+      "from": "main",
+      "to": "fw9p",
+      "label": "13,461 SOL"
+    },
+    {
+      "from": "main",
+      "to": "in86",
+      "label": "6,071 SOL"
+    },
+    {
+      "from": "sd",
+      "to": "batch",
+      "label": "每批 500 SOL"
+    },
+    {
+      "from": "sd",
+      "to": "h7g",
+      "label": "1→300 SOL 遞增"
+    },
+    {
+      "from": "batch",
+      "to": "relay",
+      "label": "每批 499.9 SOL"
+    },
+    {
+      "from": "relay",
+      "to": "rbtc",
+      "label": "約 0.605 BTC/批"
+    },
+    {
+      "from": "relay",
+      "to": "rej",
+      "label": "封鎖 / 退款",
+      "kind": "fail"
+    },
+    {
+      "from": "h7g",
+      "to": "x5b",
+      "label": "USDC(CCTP)"
+    },
+    {
+      "from": "x5b",
+      "to": "cf",
+      "label": "同額轉入"
+    },
+    {
+      "from": "cf",
+      "to": "eeuy",
+      "label": "6 筆 1.1505 BTC"
+    },
+    {
+      "from": "cf",
+      "to": "rej",
+      "label": "拒絕 18,977 USDC",
+      "kind": "fail"
+    },
+    {
+      "from": "rbtc",
+      "to": "b4ps5",
+      "label": "1.0196 BTC"
+    },
+    {
+      "from": "rbtc",
+      "to": "mrpf",
+      "label": "5 批合併"
+    },
+    {
+      "from": "rbtc",
+      "to": "eeuy",
+      "label": "3 批"
+    },
+    {
+      "from": "fw9p",
+      "to": "ark",
+      "label": "賣 10,018 SOL",
+      "kind": "sell"
+    },
+    {
+      "from": "in86",
+      "to": "cjh",
+      "label": "賣 6,071 SOL",
+      "kind": "sell"
+    },
+    {
+      "from": "ark",
+      "to": "fan",
+      "label": "USDC 拆散"
+    },
+    {
+      "from": "cjh",
+      "to": "fan",
+      "label": "573,381 USDC"
+    }
+  ],
+  "timeline": [
+    {
+      "time": "11-01 17:38",
+      "text": "主錢包先轉 7 SOL 給新錢包 Eze86,像是測試"
+    },
+    {
+      "time": "11-01 17:39",
+      "text": "再轉 485,270 SOL 給 Eze86,之後一直沒動"
+    },
+    {
+      "time": "11-01 18:09",
+      "text": "主錢包轉 838.41 SOL 到中轉錢包 7SDu"
+    },
+    {
+      "time": "11-01 18:10",
+      "text": "7SDu 拆成 40 / 100 / 300 / 398.4 SOL,經 Relay 換成共 1.0196 BTC"
+    },
+    {
+      "time": "11-01 18:24",
+      "text": "這 1.0196 BTC 再轉一層到 bc1q…4ps5"
+    },
+    {
+      "time": "11-01 19:22",
+      "text": "改成每批 500 SOL,每批用一個新錢包進 Relay"
+    },
+    {
+      "time": "11-01 19:31",
+      "text": "5 批換到的 BTC 合併成 3.0391 BTC(bc1q…mrpf)"
+    },
+    {
+      "time": "11-01 20:00",
+      "text": "開第二條路:SOL 轉給 6H7G 換 USDC,經 CCTP 到 Ethereum,再經 Chainflip 換 BTC"
+    },
+    {
+      "time": "11-01 20:00",
+      "text": "第二條路的金額從 1 → 50 → 100 → 200 → 300 SOL 逐次放大"
+    },
+    {
+      "time": "11-01 20:38",
+      "text": "Relay 因 BTC 流動性不足退回一批 499.9 SOL",
+      "kind": "fail"
+    },
+    {
+      "time": "11-01 20:39",
+      "text": "Relay 和 Chainflip 換到的 BTC 在同一筆交易合併成 2.9659 BTC(bc1q…eeuy)"
+    },
+    {
+      "time": "11-01 20:51",
+      "text": "Relay 以 BLOCKED_WALLET 封鎖一個分批錢包",
+      "kind": "fail"
+    },
+    {
+      "time": "11-01 21:19",
+      "text": "Chainflip 拒絕一筆 18,977 USDC(rejected by the broker),退回退款地址(約略時間)",
+      "kind": "fail"
+    },
+    {
+      "time": "11-02 12:49",
+      "text": "新錢包 Fw9P 經 Jupiter 賣 10,018 SOL,換到 948,842 USDC",
+      "kind": "sell"
+    },
+    {
+      "time": "11-02 12:50",
+      "text": "收款錢包 ARk92b 用約 83 萬 USDC 買回約 8,717 SOL"
+    },
+    {
+      "time": "11-02 13:29",
+      "text": "新錢包 86in 賣 6,071 SOL,換到 573,381 USDC",
+      "kind": "sell"
+    },
+    {
+      "time": "11-02 13:30",
+      "text": "ARk92b 把買回的 8,716 SOL 再賣掉,換到 823,042 USDC",
+      "kind": "sell"
+    },
+    {
+      "time": "11-02 13:31",
+      "text": "USDC 開始被拆成每筆約 $1,000~$2,000,打散到數十個新地址"
+    }
+  ],
+  "findings": [
+    {
+      "type": "fact",
+      "text": "主錢包在 1 分鐘內把約一半資金(485,277 SOL)移到新錢包,截至 11-02 13:45 都沒動。"
+    },
+    {
+      "type": "fact",
+      "text": "拆批的金額很固定:每批 500 SOL、每批一個新錢包,經 Relay 換到約 0.605 BTC,再在 BTC 上合併。"
+    },
+    {
+      "type": "fact",
+      "text": "Relay 換的 BTC 和 Chainflip 換的 BTC 在同一筆交易裡一起花掉,合併成 2.9659 BTC。"
+    },
+    {
+      "type": "inference",
+      "text": "能在同一筆交易一起花掉,通常代表私鑰在同一人手上,所以兩條路線推測是同一人操作。"
+    },
+    {
+      "type": "fact",
+      "text": "跨鏈曾被擋:Relay 封鎖錢包 2 次、因流動性不足退款 1 次,Chainflip 拒絕 1 次。"
+    },
+    {
+      "type": "fact",
+      "text": "11-02 開始在市場直接賣出:賣出 24,855 SOL、買回 8,766 SOL,淨賣出 16,089 SOL。"
+    },
+    {
+      "type": "inference",
+      "text": "賣出後馬上買回再賣、把 USDC 拆給大量新地址,可能是為了增加追蹤難度。"
+    }
+  ],
+  "caveats": [
+    "「bn hacker」是追蹤工具裡的標籤,本站沒有獨立證實這個地址的身分。",
+    "只追 0.5 SOL 以上的轉帳和主要路線;打散後的小額地址沒有逐一追。",
+    "BTC 數量是截至 11-02 13:45 監控到的地址餘額,之後的移動不在本案例內。",
+    "美元金額是每筆賣出實際換到的 USDC,不是用固定價格換算。"
+  ],
+  "sources": [
+    {
+      "name": "Solscan(Solana 交易)",
+      "url": "https://solscan.io/account/AffzFDKZbyMiU11zmVBoAqD25ugpr7xoWWyRyGigBEaU"
+    },
+    {
+      "name": "mempool.space(BTC 交易)",
+      "url": "https://mempool.space/address/bc1qr90qulgpa5pmuy24njkz3fe0cqrfcmye4feeuy"
+    },
+    {
+      "name": "Etherscan(ETH 中繼)",
+      "url": "https://etherscan.io/address/0x5b5c62f6140fdc5fc19105dccd89dfb1b4d66429"
+    },
+    {
+      "name": "Relay 跨鏈紀錄",
+      "url": "https://relay.link/transactions"
+    },
+    {
+      "name": "Chainflip Explorer",
+      "url": "https://scan.chainflip.io/"
+    }
+  ]
+}

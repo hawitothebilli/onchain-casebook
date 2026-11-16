@@ -1,0 +1,34 @@
+{
+  "slug": "topic-YYYY-MM-DD",
+  "title": "誰、做了什麼(12~24 字)",
+  "date": "YYYY-MM-DD",
+  "status": "追蹤中",
+  "asof": "YYYY-MM-DD HH:MM",
+  "summary": "一句話結論,含最重要的數字(≤ 60 字)",
+  "tags": ["拆批轉出", "跨鏈"],
+  "stats": [
+    {"label": "數字卡標題", "value": "123 SOL", "note": "選填,一行補充"},
+    {"label": "數字卡標題", "value": "1.0 BTC"},
+    {"label": "數字卡標題", "value": "3 次"}
+  ],
+  "nodes": [
+    {"id": "start", "name": "起點錢包", "role": "source", "col": 0, "chain": "sol", "addr": "完整地址", "note": "≤ 18 字"},
+    {"id": "next", "name": "收款錢包", "role": "wallet", "col": 1, "chain": "sol", "addr": "完整地址", "note": "≤ 18 字"},
+    {"id": "many", "name": "一群錢包", "role": "group", "col": 2, "chain": "sol", "note": "幾個、每個多少", "members": []}
+  ],
+  "edges": [
+    {"from": "start", "to": "next", "label": "金額或動作"},
+    {"from": "next", "to": "many", "label": "金額或動作", "kind": "flow"}
+  ],
+  "timeline": [
+    {"time": "MM-DD HH:MM", "text": "發生了什麼(台灣時間,舊到新)"}
+  ],
+  "findings": [
+    {"type": "fact", "text": "鏈上看得到的事實"},
+    {"type": "inference", "text": "從行為推出來的推論,寫「推測」「可能」"}
+  ],
+  "caveats": ["至少一條限制或不確定的地方"],
+  "sources": [
+    {"name": "Solscan", "url": "https://solscan.io/"}
+  ]
+}

@@ -1,0 +1,372 @@
+{
+  "slug": "max-coin-2026-11-12",
+  "title": "Max coin 同秒買入團隊賺 $131 萬",
+  "date": "2026-11-12",
+  "status": "追蹤中",
+  "asof": "2026-11-12 20:46",
+  "summary": "15 個錢包分 4 組、在上線後 1~4 分鐘同一秒買入,獲利約 $131 萬,之後匯進相同的 Coinbase 充值地址兌現。",
+  "tags": [
+    "迷因幣上線",
+    "同秒買入",
+    "交易所兌現"
+  ],
+  "stats": [
+    {
+      "label": "早期團隊獲利",
+      "value": "約 $131 萬",
+      "note": "15 個錢包,GMGN 計算"
+    },
+    {
+      "label": "同秒買入",
+      "value": "4 組",
+      "note": "上線後 54、110、213、220 秒"
+    },
+    {
+      "label": "單錢包買入成本",
+      "value": "$28~$2,859",
+      "note": ""
+    },
+    {
+      "label": "匯進 Coinbase 充值地址",
+      "value": "約 7,626 SOL",
+      "note": "兩個地址合計"
+    },
+    {
+      "label": "團隊仍持有",
+      "value": "約 5,359 SOL",
+      "note": "13 個錢包,不含開發者"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "relay",
+      "name": "Relay 出款",
+      "role": "service",
+      "col": 0,
+      "chain": "sol",
+      "addr": "F7p3dFrjRTbtRp8FRF6qHLomXbKRBzpvBLjtQcfcgmNe",
+      "note": "從別條鏈跨過來"
+    },
+    {
+      "id": "kucoin",
+      "name": "KuCoin 出金",
+      "role": "service",
+      "col": 0,
+      "chain": "sol",
+      "addr": "BmFdpraQhkiDQE6SnfG5omcA1VwzqfXrwtNYBwWTymy6",
+      "note": "交易所熱錢包"
+    },
+    {
+      "id": "binance",
+      "name": "Binance 出金",
+      "role": "service",
+      "col": 0,
+      "chain": "sol",
+      "addr": "5tzFkiKscXHK5ZXCGbXZxdw7gTjjD1mBwuoFbhUvuAi9",
+      "note": "交易所熱錢包"
+    },
+    {
+      "id": "hetf",
+      "name": "注資錢包",
+      "role": "wallet",
+      "col": 1,
+      "chain": "sol",
+      "addr": "HETfTCyES6PCisk5He9cc8NePguiuYpMiJj88ZHaWuyn",
+      "note": "上線前 1 天分錢"
+    },
+    {
+      "id": "g1",
+      "name": "G1 同秒 54 秒",
+      "role": "group",
+      "col": 2,
+      "chain": "sol",
+      "note": "6 個,獲利約 $44 萬",
+      "members": [
+        "9vu8dxrw89VoHrDV29UvNdnZJ6J8vDZBjFY5ZpXeVxnu",
+        "B6CfTRyQNBxywA1Ft9vGMwzLvpH8j5bsaLSs3TiRA6Uo",
+        "3Xng9NENJKzrW98mp7zxrryuKpYxE8BYTiEi3uebeChm",
+        "2Rahvi38DmXs4eND9E9VD5FmxyEkTdxAzrP4LJJ6Lb3P",
+        "2q75jvCDqSx5bAVnMjQTUjNZEfffwxkph9dFoeo7Z3uw",
+        "FXAXK38ULkmSim2ihesxAe1LQYD7wYA5Yzo5niXfwjF4"
+      ]
+    },
+    {
+      "id": "g2",
+      "name": "G2 同秒 110 秒",
+      "role": "group",
+      "col": 2,
+      "chain": "sol",
+      "note": "3 個,獲利約 $37 萬",
+      "members": [
+        "4znhtBKXPPXYREtRNYnmWgQxxxYGcpRU1BsLonc33zxN",
+        "8Te6xtJr1vLj5wMEDzKasUf9xjYtrq5f9hu2qYiz53oq",
+        "3N4ACDGnvCt5YnE4BymWHBCvMo16uuH4cg58aquYYc1M"
+      ]
+    },
+    {
+      "id": "g3",
+      "name": "G3 同秒 213 秒",
+      "role": "group",
+      "col": 2,
+      "chain": "sol",
+      "note": "2 個,獲利約 $19 萬",
+      "members": [
+        "7eBgMLpYGF76xVGoBc2tyjSJAeU1yVQeQMsR8xS7PBg7",
+        "EddoXyDtbVg1sdPtEDXremCMZ1zZMzetnCV1N1a5my7G",
+        "DuWk3Cia2qbqUwnYwiVJ7NspWFbaactS5ttFQscHLhAG",
+        "9ALMLsTFMUgqXGU449WvvLE9zHhQmRPhMejmukwmX7tD"
+      ]
+    },
+    {
+      "id": "g4",
+      "name": "G4 同秒 220 秒",
+      "role": "group",
+      "col": 2,
+      "chain": "sol",
+      "note": "4 個,獲利約 $32 萬",
+      "members": [
+        "DJFc4TjJ51W5VrW7BuSyycTAYPXzQH2DvULbG7RDLBow",
+        "349VT2aypDFBM6kzKU3KJqA9ST4zAwSGi4av2TrxyYJJ",
+        "9NnNE8k2P1b9bbHuZEXe8pC1EZeJotGMtnTaLe8FRjiZ",
+        "FD4ZWt4iJWcT6vvwyNXUtvktn1pBreU8PaPvG3wHrsjc"
+      ]
+    },
+    {
+      "id": "dev",
+      "name": "開發者",
+      "role": "wallet",
+      "col": 2,
+      "chain": "sol",
+      "addr": "4cEy2Dy9bYT9u54h7S7oodJBe4nUTVcZ2mWdXPtgozer",
+      "note": "和團隊無直接轉帳"
+    },
+    {
+      "id": "fmy",
+      "name": "充值地址 1",
+      "role": "exit",
+      "col": 3,
+      "chain": "sol",
+      "addr": "FMyie5Ba99zYL9PzVkFr8nTeXxweeMx1Vokp3oC6CgnS",
+      "note": "收 5,090 SOL"
+    },
+    {
+      "id": "q6",
+      "name": "充值地址 2",
+      "role": "exit",
+      "col": 3,
+      "chain": "sol",
+      "addr": "6QEsn7DjRjzP48ujMxW89zEaijsEdrqLURgwUvNSCAfL",
+      "note": "收 2,536 SOL"
+    },
+    {
+      "id": "dnsx",
+      "name": "收集錢包",
+      "role": "wallet",
+      "col": 3,
+      "chain": "sol",
+      "addr": "DnsXHh6PuqHdafSTBq3WAhXNiuD7A4qV2puVYW5KsK4V",
+      "note": "剩 300 SOL"
+    },
+    {
+      "id": "n3rc",
+      "name": "存放錢包",
+      "role": "wallet",
+      "col": 3,
+      "chain": "sol",
+      "addr": "3Nrcitd85fBdWK7G3vNjapCyyUfEejdzqtszQaoFqN6E",
+      "note": "1,410 SOL 未動"
+    },
+    {
+      "id": "cb",
+      "name": "Coinbase 熱錢包",
+      "role": "exit",
+      "col": 4,
+      "chain": "sol",
+      "many": true,
+      "note": "5 個熱錢包"
+    },
+    {
+      "id": "suc8",
+      "name": "下游錢包",
+      "role": "wallet",
+      "col": 4,
+      "chain": "sol",
+      "addr": "SUc8FLPQ2E6CDx7jrCEs5sHDvbqcspnzUKUssfDYPGx",
+      "note": "還在買新幣"
+    }
+  ],
+  "edges": [
+    {
+      "from": "relay",
+      "to": "hetf",
+      "label": "25.34 SOL"
+    },
+    {
+      "from": "hetf",
+      "to": "g3",
+      "label": "每個約 4.1~4.5 SOL"
+    },
+    {
+      "from": "relay",
+      "to": "g1",
+      "label": "注資"
+    },
+    {
+      "from": "relay",
+      "to": "g2",
+      "label": "注資"
+    },
+    {
+      "from": "kucoin",
+      "to": "g1",
+      "label": "注資"
+    },
+    {
+      "from": "binance",
+      "to": "g4",
+      "label": "注資"
+    },
+    {
+      "from": "g1",
+      "to": "fmy",
+      "label": "1,601 SOL"
+    },
+    {
+      "from": "g3",
+      "to": "fmy",
+      "label": "1,661 SOL"
+    },
+    {
+      "from": "g4",
+      "to": "fmy",
+      "label": "1,828 SOL"
+    },
+    {
+      "from": "g1",
+      "to": "q6",
+      "label": "638 SOL"
+    },
+    {
+      "from": "g2",
+      "to": "q6",
+      "label": "1,898 SOL"
+    },
+    {
+      "from": "g1",
+      "to": "dnsx",
+      "label": "365 SOL"
+    },
+    {
+      "from": "g4",
+      "to": "n3rc",
+      "label": "1,410 SOL"
+    },
+    {
+      "from": "fmy",
+      "to": "cb",
+      "label": "幾分鐘內整筆轉入"
+    },
+    {
+      "from": "q6",
+      "to": "cb",
+      "label": "幾分鐘內整筆轉入"
+    },
+    {
+      "from": "dnsx",
+      "to": "suc8",
+      "label": "395 SOL"
+    }
+  ],
+  "timeline": [
+    {
+      "time": "11-11 05:21",
+      "text": "注資錢包 HETf 從 Relay 收到 25.34 SOL(從別條鏈跨過來)"
+    },
+    {
+      "time": "11-11 05:24",
+      "text": "HETf 把錢分給 6 個新錢包,每個約 4.1~4.5 SOL"
+    },
+    {
+      "time": "11-12 04:33",
+      "text": "開發者錢包從 Coinbase 出金拿到 5.84 SOL"
+    },
+    {
+      "time": "11-12 04:56",
+      "text": "Max coin 在 Pump.fun 建立"
+    },
+    {
+      "time": "11-12 04:57",
+      "text": "G1 的 5 個錢包在同一秒買入(上線後 54 秒),每個成本約 $28~$55"
+    },
+    {
+      "time": "11-12 04:58",
+      "text": "G2 的 3 個錢包在同一秒買入(上線後 110 秒)"
+    },
+    {
+      "time": "11-12 05:00",
+      "text": "G3、G4 分別同秒買入(上線後 213、220 秒);同一分鐘 Max coin 畢業上 AMM"
+    },
+    {
+      "time": "11-12 08:20",
+      "text": "G4 的兩個錢包轉 1,410 SOL 到存放錢包,之後未動"
+    },
+    {
+      "time": "11-12 09:49",
+      "text": "G1~G4 開始把 SOL 匯進兩個充值地址,幾分鐘內被轉進 Coinbase 熱錢包"
+    },
+    {
+      "time": "11-12 12:00",
+      "text": "收集錢包轉 395 SOL 給下游錢包 SUc8"
+    },
+    {
+      "time": "11-12 17:24",
+      "text": "SUc8 仍在小額連續買另一顆新幣"
+    }
+  ],
+  "findings": [
+    {
+      "type": "fact",
+      "text": "15 個錢包在上線後 1~4 分鐘、分 4 組同一秒買入,單錢包成本 $28~$2,859,獲利合計約 $131 萬。"
+    },
+    {
+      "type": "fact",
+      "text": "4 組中有 3 組把錢匯進同一個充值地址 FMyie5,2 組匯進 6QEsn7;兩個地址收到後幾分鐘內整筆轉進 Coinbase 熱錢包。"
+    },
+    {
+      "type": "inference",
+      "text": "交易所通常給每個帳戶固定的充值地址,所以 4 組推測是同一個團隊。"
+    },
+    {
+      "type": "fact",
+      "text": "啟動資金來自 Relay、Binance、KuCoin 的出金;HETf 在上線前 1 天把跨鏈來的 25 SOL 分給 6 個新錢包。"
+    },
+    {
+      "type": "inference",
+      "text": "用不同來源注資,可能是為了讓錢包看起來互不相關。"
+    },
+    {
+      "type": "fact",
+      "text": "開發者錢包和這 4 組之間沒有找到直接轉帳。"
+    }
+  ],
+  "caveats": [
+    "「同一個團隊」是推論:同秒買入加共用充值地址是很強的關聯,但不是證明。",
+    "只分析了 GMGN 獲利前 100 名與 bundler 標籤前 100 名,更小的錢包可能沒找到。",
+    "獲利是 GMGN 依成交價計算的數字;G2 的 4znh 沒有資金來源資料。",
+    "仍持有的數量是 11-12 20:46 查的餘額。"
+  ],
+  "sources": [
+    {
+      "name": "GMGN 代幣頁",
+      "url": "https://gmgn.ai/sol/token/5qaP7oKUqKffwwo5DaEqDoTtsBLMpdbQTxEkCDaTpump"
+    },
+    {
+      "name": "Solscan 代幣頁",
+      "url": "https://solscan.io/token/5qaP7oKUqKffwwo5DaEqDoTtsBLMpdbQTxEkCDaTpump"
+    },
+    {
+      "name": "Solscan:Coinbase Hot Wallet 1 標籤",
+      "url": "https://solscan.io/account/FpwQQhQQoEaVu3WU2qZMfF1hx48YyfwsLoRgXG83E99Q"
+    }
+  ]
+}

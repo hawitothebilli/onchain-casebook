@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>方法與名詞|鏈上資金追蹤案例庫</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top"><span class="brand">鏈上資金追蹤案例庫</span><a href="index.html">案例</a><a class="on" href="guide.html">方法與名詞</a></nav>
+  <h1>怎麼追一筆錢</h1>
+  <p class="lead">追蹤只需要公開資料:區塊鏈上每一筆轉帳都有時間、金額、從哪個地址到哪個地址。難的是錢會被拆開、換鏈、混在一起,所以要一層一層跟。</p>
+
+  <h2>追蹤步驟</h2>
+  <ol class="steps">
+    <li><b>找起點:</b>從一個已知的地址開始,列出它所有「轉出」的交易。</li>
+    <li><b>跟收款地址:</b>每個收到錢的地址都加進追蹤名單,再看它又轉給誰。</li>
+    <li><b>辨認服務:</b>交易數上千的地址通常是交易所、跨鏈橋或協議,不是個人,到這裡就改查服務本身的紀錄(例如跨鏈橋的訂單)。</li>
+    <li><b>跨鏈要換工具:</b>錢從 Solana 換到 BTC 或 Ethereum 後,要用那條鏈的瀏覽器繼續跟。</li>
+    <li><b>分清事實和推論:</b>轉帳是事實;「這些錢包是同一個人」是推論,一定要寫出依據。</li>
+  </ol>
+
+  <h2>名詞</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>名詞</th><th>白話</th></tr></thead>
+    <tbody>
+      <tr><td>地址 / 錢包</td><td>區塊鏈上的帳戶,用一串英數代表,任何人都查得到它的餘額和交易。</td></tr>
+      <tr><td>區塊瀏覽器</td><td>查鏈上資料的網站,例如 Solscan(Solana)、mempool.space(BTC)、Etherscan(Ethereum)。</td></tr>
+      <tr><td>拆批</td><td>把一大筆錢拆成很多筆固定金額(例如每筆 500 SOL)轉出,讓單筆看起來不顯眼。</td></tr>
+      <tr><td>跨鏈橋</td><td>把一條鏈上的資產換成另一條鏈的資產的服務。本站案例出現 Relay、Chainflip、CCTP。</td></tr>
+      <tr><td>Relay</td><td>跨鏈服務。錢存進它的收款地址,幾分鐘到二十幾分鐘後在另一條鏈收到;流動性不夠會退款。</td></tr>
+      <tr><td>Chainflip</td><td>跨鏈換幣協議。每筆交易會開一個一次性的「存款地址」,錢存進去後換成指定的幣送到目的地;可能拒絕可疑的存款。</td></tr>
+      <tr><td>CCTP</td><td>Circle 的跨鏈轉帳方式:在一條鏈銷毀 USDC,在另一條鏈重新發出同樣數量。</td></tr>
+      <tr><td>合併</td><td>把很多個地址的錢在一筆交易裡集中到一個地址。能一起花掉,通常代表私鑰在同一人手上。</td></tr>
+      <tr><td>CoinJoin(混幣)</td><td>很多人的錢放進同一筆交易、換出一樣金額的輸出,之後分不出哪個輸出是誰的。</td></tr>
+      <tr><td>市場賣出</td><td>在去中心化交易所(例如透過 Jupiter)把幣直接賣成穩定幣(USDC)。</td></tr>
+      <tr><td>打散</td><td>把一筆錢分成很多小額,轉給大量新地址。</td></tr>
+      <tr><td>充值地址</td><td>交易所給每個用戶的專屬收款地址,錢進來後很快被轉進交易所的熱錢包。</td></tr>
+      <tr><td>熱錢包</td><td>交易所日常收付用的大錢包,交易數非常多。</td></tr>
+      <tr><td>迷因幣</td><td>任何人都能發行的小幣,價格波動極大。</td></tr>
+      <tr><td>同秒買入</td><td>好幾個錢包在同一秒買同一顆新幣,通常是同一人用程式一次送出。</td></tr>
+    </tbody>
+  </table></div>
+
+  <footer>新增名詞的規則見 repo 裡的 <code>AGENTS.md</code> §3。</footer>
+</div>
+</body>
+</html>
