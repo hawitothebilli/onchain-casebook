@@ -68,5 +68,22 @@ ul.find b { font-size: 12px; font-weight: 600; margin-right: 8px; }
 ul.find li b { color: var(--teal); }
 ul.find li.inference b { color: var(--violet); }
 ul.plain { padding-left: 1.2em; color: var(--muted); }
+/* 訊號成績頁 */
+.charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: 16px; }
+.chart { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; min-width: 0; }
+.chart h3 { margin: 0; font-size: 16px; }
+.chart .meta { margin: 2px 0 10px; }
+.bar { display: grid; grid-template-columns: 8.5em minmax(0, 1fr) 15.5em; gap: 10px; align-items: center; font-size: 13.5px; margin: 6px 0; }
+.bar .bt { height: 14px; background: var(--grid); border-radius: 3px; overflow: hidden; }
+.bar .bt i { display: block; height: 100%; background: var(--teal); border-radius: 3px; }
+.bar .bv { font-family: var(--mono); font-size: 13px; white-space: nowrap; }
+.bar small { color: var(--muted); font-size: 11.5px; }
+.filters { display: flex; flex-wrap: wrap; gap: 8px 18px; color: var(--muted); font-size: 14px; }
+.filters select, .filters input[type=number] { background: var(--panel); color: var(--fg); border: 1px solid var(--line); border-radius: 6px; padding: 3px 6px; font: inherit; }
+.filters input[type=number] { width: 5em; }
+.btn { background: var(--panel); color: var(--fg); border: 1px solid var(--line); border-radius: 6px; padding: 6px 14px; font: inherit; cursor: pointer; }
+.up, td.up { color: var(--teal); }
+td.k-sell { color: var(--red); }
+@media (max-width: 520px) { .bar { grid-template-columns: 6.5em 1fr; } .bar .bv { grid-column: 2; } }
 footer { margin-top: 56px; padding-top: 14px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
 .err { color: var(--red); }

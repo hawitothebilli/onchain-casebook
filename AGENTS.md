@@ -20,6 +20,7 @@
 ```
 index.html              首頁:專案介紹 + 案例卡片(讀 cases/index.json 自動產生)
 case.html?c=<slug>      案例頁:一個模板,讀 cases/<slug>.json 自動畫出整頁
+signals.html            訊號成績:讀 data/signals.json + data/trades.json,圖表和表格都在瀏覽器算
 guide.html              方法與名詞:追蹤方法、名詞解釋
 cases/index.json        案例清單(首頁卡片的資料)
 cases/<slug>.json       每個案例一個檔
@@ -125,7 +126,15 @@ tools/check_cases.py    檢查所有案例檔格式(新增後一定要跑)
 - 地址一律等寬字型 + 中間省略(`Affz…BEaU`),點了開區塊瀏覽器。
 - 手機寬度(375px)不能出現整頁橫向捲動;流向圖放在可左右捲的框裡。
 
-## 8. 修改程式時
+## 8. 訊號成績頁(signals.html)
+
+- 資料是訊號機器人的決策日誌匯出:`data/signals.json` 是 `{"meta":{fields,asof,note},"rows":[[...]]}`,
+  欄位順序以 `meta.fields` 為準;`data/trades.json` 是真金試跑的彙總。
+- **只放公開資訊**:代幣地址、鏈、市值、倍數、決策結果。不放錢包標籤、錢包地址、金額以外的帳戶資料。
+- 更新資料 = 只換這兩個 JSON 並改 `meta.asof`;圖表的分組寫在 `assets/signals.js` 的 `chart(...)` 呼叫。
+- `max_x_72h` 是 72 小時內的**高點**,文字上要寫清楚「不是實際賣得到的價格」。
+
+## 9. 修改程式時
 
 - `assets/app.js` 不依賴任何框架或建置工具,直接用瀏覽器原生 JS。
 - 改了欄位格式,要同時改:`templates/case.json`、`tools/check_cases.py`、這份文件第 4 節。

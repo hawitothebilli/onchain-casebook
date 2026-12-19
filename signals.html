@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>訊號成績|鏈上資金追蹤案例庫</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top"><span class="brand">鏈上資金追蹤案例庫</span><a href="index.html">案例</a><a class="on" href="signals.html">訊號成績</a><a href="guide.html">方法與名詞</a></nav>
+  <main>
+    <h1>聰明錢訊號，事後準不準?</h1>
+    <p class="lead">訊號機器人每看到一個被追蹤的錢包「第一次買進」一顆幣，就記一筆決策(進場或略過、原因),之後 15 分鐘到 72 小時持續記錄市值。這頁用這些紀錄回頭檢查:分數高的錢包、越多人一起買，真的比較準嗎?</p>
+    <p class="meta" id="asof"></p>
+    <div class="stats" id="kpi"></div>
+
+    <h2>哪些條件比較準</h2>
+    <p class="lead">長條 = 訊號後 72 小時內<b>曾經</b>漲到 2 倍的比例;括號是 5 倍的比例和筆數。這是高點，不是實際賣得到的價格。</p>
+    <div class="charts" id="charts"></div>
+
+    <h2>真金試跑結果(2026 年 10 月)</h2>
+    <p class="lead" id="tr-lead"></p>
+    <div class="tbl"><table id="trades"></table></div>
+
+    <h2>每一筆訊號</h2>
+    <div class="filters">
+      <label>類型 <select id="f-kind"><option value="">全部</option></select></label>
+      <label>鏈 <select id="f-chain"><option value="">全部</option></select></label>
+      <label>WQ ≥ <input id="f-wq" type="number" min="0" max="100" step="5" value="0"></label>
+      <label><input id="f-2x" type="checkbox"> 只看碰到 2 倍的</label>
+    </div>
+    <p class="meta" id="count"></p>
+    <div class="tbl"><table id="rows"></table></div>
+    <p><button id="more" class="btn">顯示更多</button></p>
+  </main>
+  <footer>資料來自訊號機器人的決策日誌(只含公開的代幣地址與市值，不含錢包標籤)。不是投資建議;迷因幣大多會歸零。</footer>
+</div>
+<script src="assets/signals.js"></script>
+</body>
+</html>
